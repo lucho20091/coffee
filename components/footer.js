@@ -90,9 +90,9 @@ class CustomFooter extends HTMLElement {
             <h3>Quick Links</h3>
             <ul>
               <li><a href="index.html">Home</a></li>
-              <li><a href="#menu">Menu</a></li>
+              <li><a href="menu.html">Menu</a></li>
               <li><a href="about.html">About Us</a></li>
-              <li><a href="#contact">Contact</a></li>
+              <li><a href="contact.html">Contact</a></li>
             </ul>
           </div>
           <div class="footer-links">

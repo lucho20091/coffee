@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu | Brewed Bliss Café</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  </head>
+  <body class="bg-amber-50">
+    <custom-navbar></custom-navbar>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+      <section class="mb-16 text-center">
+        <h1
+          class="text-4xl md:text-6xl font-bold mb-6 font-serif text-amber-900 mt-4"
+        >
+          Our Menu
+        </h1>
+        <p class="text-xl text-gray-700 max-w-2xl mx-auto">
+          Handcrafted with care using the finest ingredients
+        </p>
+      </section>
+
+      <!-- Coffee Menu -->
+      <section class="mb-20">
+        <h2
+          class="text-3xl font-bold mb-8 text-amber-900 font-serif border-b-2 border-amber-200 pb-2"
+        >
+          Coffee
+        </h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-white p-6 rounded-xl shadow-md">
+            <div class="flex justify-between items-start mb-2">
+              <h3 class="text-xl font-bold">Espresso</h3>
+              <span class="text-amber-800 font-bold">$3.50</span>
+            </div>
+            <p class="text-gray-600">
+              Rich and concentrated coffee served in a demitasse cup
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-md">
+            <div class="flex justify-between items-start mb-2">
+              <h3 class="text-xl font-bold">Americano</h3>
+              <span class="text-amber-800 font-bold">$4.00</span>
+            </div>
+            <p class="text-gray-600">
+              Espresso with hot water for a smooth, mellow flavor
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-md">
+            <div class="flex justify-between items-start mb-2">
+              <h3 class="text-xl font-bold">Cappuccino</h3>
+              <span class="text-amber-800 font-bold">$4.75</span>
+            </div>
+            <p class="text-gray-600">
+              Espresso with steamed milk and a silky layer of foam
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-md">
+            <div class="flex justify-between items-start mb-2">
+              <h3 class="text-xl font-bold">Latte</h3>
+              <span class="text-amber-800 font-bold">$4.75</span>
+            </div>
+            <p class="text-gray-600">
+              Espresso with generous amount of steamed milk
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pastries -->
+      <section class="mb-20">
+        <h2
+          class="text-3xl font-bold mb-8 text-amber-900 font-serif border-b-2 border-amber-200 pb-2"
+        >
+          Pastries
+        </h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-white p-6 rounded-xl shadow-md">
+            <div class="flex justify-between items-start mb-2">
+              <h3 class="text-xl font-bold">Croissant</h3>
+              <span class="text-amber-800 font-bold">$3.50</span>
+            </div>
+            <p class="text-gray-600">Buttery, flaky pastry baked fresh daily</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-md">
+            <div class="flex justify-between items-start mb-2">
+              <h3 class="text-xl font-bold">Almond Danish</h3>
+              <span class="text-amber-800 font-bold">$4.25</span>
+            </div>
+            <p class="text-gray-600">
+              Layered pastry with almond cream filling
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+      feather.replace();
+    </script>
+  </body>
+</html>
