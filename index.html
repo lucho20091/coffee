@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brewed Bliss Café | Artisanal Coffee Experience</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+  </head>
+  <body class="bg-amber-50">
+    <custom-navbar></custom-navbar>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Hero Section -->
+      <section
+        id="vanta-bg"
+        class="relative h-screen flex items-center justify-center text-center px-4"
+      >
+        <div class="absolute inset-0 bg-black opacity-30"></div>
+        <div class="relative z-10 text-white max-w-2xl">
+          <h1 class="text-5xl md:text-7xl font-bold mb-6 font-serif">
+            Sip. Savor. Repeat.
+          </h1>
+          <p class="text-xl md:text-2xl mb-8">
+            Discover handcrafted coffee blends from around the world, roasted
+            fresh daily.
+          </p>
+          <a
+            href="#menu"
+            class="inline-block bg-amber-700 hover:bg-amber-800 text-white font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105"
+            >Explore Menu</a
+          >
+        </div>
+      </section>
+
+      <!-- Featured Products -->
+      <section class="py-20" id="menu">
+        <h2
+          class="text-3xl md:text-4xl font-bold text-center mb-16 text-amber-900 font-serif"
+        >
+          Our Signature Blends
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105"
+          >
+            <img
+              src="http://static.photos/black/640x360/1"
+              alt="Dark Roast"
+              class="w-full h-64 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2 text-amber-900">
+                Midnight Espresso
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Intense dark roast with chocolate undertones
+              </p>
+              <span class="text-amber-800 font-bold">$4.50</span>
+            </div>
+          </div>
+          <div
+            class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105"
+          >
+            <img
+              src="http://static.photos/coffee/640x360/2"
+              alt="Medium Roast"
+              class="w-full h-64 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2 text-amber-900">
+                Sunrise Blend
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Balanced medium roast with citrus notes
+              </p>
+              <span class="text-amber-800 font-bold">$4.00</span>
+            </div>
+          </div>
+          <div
+            class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105"
+          >
+            <img
+              src="http://static.photos/brown/640x360/3"
+              alt="Light Roast"
+              class="w-full h-64 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-2 text-amber-900">
+                Cloud Chaser
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Light roast with floral and berry aromas
+              </p>
+              <span class="text-amber-800 font-bold">$4.25</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us -->
+      <section class="py-20 bg-amber-100 rounded-3xl mb-20">
+        <div class="max-w-4xl mx-auto px-4">
+          <div class="flex flex-col md:flex-row items-center gap-10">
+            <div class="md:w-1/2">
+              <img
+                src="http://static.photos/coffee/640x360/4"
+                alt="Coffee Shop"
+                class="rounded-xl shadow-lg w-full"
+              />
+            </div>
+            <div class="md:w-1/2">
+              <h2 class="text-3xl font-bold mb-6 text-amber-900 font-serif">
+                Our Story
+              </h2>
+              <p class="text-gray-700 mb-4">
+                Founded in 2010, Brewed Bliss Café began as a small cart in
+                Portland's farmer's market. Our passion for ethically sourced
+                beans and artisanal roasting techniques quickly gained a
+                following.
+              </p>
+              <p class="text-gray-700 mb-6">
+                Today, we continue to roast in small batches to ensure each cup
+                meets our exacting standards of quality and flavor.
+              </p>
+              <a
+                href="about.html"
+                class="text-amber-700 font-semibold hover:text-amber-900 flex items-center gap-2"
+              >
+                Learn more <i data-feather="arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+      feather.replace();
+      VANTA.WAVES({
+        el: "#vanta-bg",
+        color: 0x4b3412,
+        waveHeight: 20,
+        shininess: 50,
+        waveSpeed: 0.5,
+        zoom: 0.8,
+      });
+    </script>
+    <script src="https://deepsite.hf.co/deepsite-badge.js"></script>
+  </body>
+</html>
